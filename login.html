@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>業務版ログイン | 訪問リスト</title>
+  <style>
+    :root {
+      --bg: #f3f6f3;
+      --panel: #fff;
+      --line: #d5ddd6;
+      --text: #17211b;
+      --muted: #647067;
+      --green: #28754a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      color: var(--text);
+      background: var(--bg);
+      font-family: "Yu Gothic", "Meiryo", system-ui, sans-serif;
+    }
+    .login {
+      width: min(440px, 100%);
+      padding: 26px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 14px 36px rgba(25, 35, 27, .08);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .mark {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      background: var(--green);
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; }
+    p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 14px;
+    }
+    button, a {
+      width: 100%;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      font: inherit;
+      text-decoration: none;
+    }
+    button {
+      margin-top: 22px;
+      color: #758079;
+      background: #edf0ee;
+      border: 1px solid #d3d9d5;
+      cursor: not-allowed;
+    }
+    .status {
+      margin-top: 12px;
+      padding: 10px 12px;
+      color: #6d521d;
+      background: #fff5df;
+      border: 1px solid #ead4a8;
+      border-radius: 6px;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+    .back {
+      margin-top: 18px;
+      color: var(--green);
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    .security {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+    .security strong { display: block; margin-bottom: 7px; font-size: 13px; }
+    .security ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.75;
+    }
+  </style>
+</head>
+<body>
+  <section class="login">
+    <div class="brand"><div class="mark">訪</div><strong>訪問リスト 業務版</strong></div>
+    <h1>ログイン</h1>
+    <p>個人データを扱う業務版は、許可されたGoogleアカウントだけが利用できる設計にします。</p>
+    <button type="button" disabled>Googleでログイン</button>
+    <div class="status">現在は画面確認用です。Firebase Authenticationと接続した後にログインが有効になります。</div>
+    <div class="security">
+      <strong>本接続時のセキュリティ</strong>
+      <ul>
+        <li>独自パスワードをサイト内へ保存しない</li>
+        <li>許可したGoogleアカウントだけ利用可能</li>
+        <li>未ログイン状態では業務データを取得できない</li>
+        <li>データベース側でも利用者を確認する</li>
+      </ul>
+    </div>
+    <a class="back" href="./">入口へ戻る</a>
+  </section>
+</body>
+</html>
